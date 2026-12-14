@@ -1,6 +1,6 @@
 (function () {
     const params = new URLSearchParams(window.location.search);
-    const videoId = params.get('v');
+    const videoId = resolveID(params.get('v'));
     const playerEl = document.getElementById('player');
     const errorEl = document.getElementById('error');
   
@@ -9,6 +9,7 @@
       playerEl.hidden = true;
       return;
     }
+
   
     const embedQuery = new URLSearchParams({
       playsinline: '1',
@@ -24,3 +25,17 @@
   
     playerEl.appendChild(iframe);
     })();
+
+
+function resolveID(id)
+{
+    switch (id) 
+    {
+        case 'messi': return '_QOZq4OLYhA';
+        case 'mesi': return '_QOZq4OLYhA';
+        case ':3': return 'Rn5u2-wgKtk';
+        case ':4': return 'Rn5u2-wgKtk';
+        
+        default: return id;
+    }
+}
