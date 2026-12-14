@@ -35,6 +35,8 @@ function resolveID(id)
         case 'mesi': return '_QOZq4OLYhA';
         case ':3': return 'Rn5u2-wgKtk';
         case ':4': return 'Rn5u2-wgKtk';
+
+        case 'israel:3': return 'jai6aW6cVU4';
         
         default: return id;
     }
